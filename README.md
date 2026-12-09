@@ -13,6 +13,8 @@
 >
 > 这不是一个「让模型写页面」的 Demo，而是一套把生成式 UI 关进契约里的参考实现：11 种事件、5 类组件、54 个离线测试、两个前端渲染器。
 
+📄 **配套 CSDN 实战文章**：[Agent 别再直接吐 HTML 了：Spring Boot 3 + Spring Cloud Gateway + Vue 3/React 18 实现可校验的生成式 UI](https://blog.csdn.net/qwe86314/article/details/172104628)
+
 ![AgentGenUI 确认卡](docs/ui-confirm.png)
 
 ## 它解决什么问题
